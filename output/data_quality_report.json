@@ -1,0 +1,40 @@
+{
+  "rows_in": 2271,
+  "rows_out": 2172,
+  "removed_by_rule": {
+    "blank_symbol": 0,
+    "unparseable_date": 0,
+    "missing_price": 28,
+    "non_positive_price": 11,
+    "high_below_low": 0,
+    "open_or_close_outside_high_low": 15,
+    "negative_volume": 0,
+    "duplicate_symbol_date": 45
+  },
+  "duplicate_keys_with_conflicting_values": 1,
+  "rows_kept_with_missing_volume": 51,
+  "large_daily_moves_flagged_not_dropped": [],
+  "per_symbol": {
+    "AAPL": {
+      "rows": 725,
+      "first_date": "2023-01-03",
+      "last_date": "2025-11-17",
+      "max_gap_calendar_days": 5,
+      "weekdays_without_a_row": 25
+    },
+    "GOOGL": {
+      "rows": 728,
+      "first_date": "2023-01-03",
+      "last_date": "2025-11-17",
+      "max_gap_calendar_days": 4,
+      "weekdays_without_a_row": 22
+    },
+    "MSFT": {
+      "rows": 719,
+      "first_date": "2023-01-03",
+      "last_date": "2025-11-17",
+      "max_gap_calendar_days": 4,
+      "weekdays_without_a_row": 31
+    }
+  }
+}
